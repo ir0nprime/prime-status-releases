@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.1.0/PrimeStatus-1.1.0.apk",
-  "sha256": "07768669ed3fadd7aa41e405608be05a9b279c0a7dcd664515e3f302395b4bc5",
-  "notes": "أول إصدار: عرض حالات واتساب وواتساب بزنس، حفظ في المعرض، مشاهدة بالفيديو، مشاركة وحذف، مظهر فاتح وغامق، عربي وإنجليزي."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.2.0/PrimeStatus-1.2.0.apk",
+  "sha256": "0d858e432b3fb79ad39e74109eaf243d97294502f53ec219f46af821cf1f0843",
+  "notes": "تحديث 1.2.0: المشاهد بشكل ريلز بشريط إجراءات، تبويب بالأيام وتبويب المفضلة، إعدادات فولدرات جديدة، مساحة الكاش، احتفاظ تلقائي اختياري، وسبلاش متحرك."
 }
