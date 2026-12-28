@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.6.4",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.4/PrimeHub-1.6.4.2.apk",
-  "sha256": "92cb2c0192579f56e04b90de12db078a208a609d68709e0f064da4951dcce450",
-  "notes": "تحديث 1.6.4: اختيار المظهر واللغة بقى بيتحفظ ويتطبق صح، وشريط التحميل بقى يثق في فحص المحرك بدل ما يعلن إنه مش متاح، والمحرك بقى بيفحص المجلد اللي التطبيق بينزل فيه فعلًا، وأيقونات أوضح، والتبويب الشغال في الشريط بقى ليه خلفية."
+  "versionCode": 17,
+  "versionName": "1.6.5",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.5/PrimeHub-1.6.5.apk",
+  "sha256": "f32985bd1a408c3441f3bbcb3555481f8950fb3f0de703fb81767993bb50a474",
+  "notes": "تحديث 1.6.5: شاشة التحميل بقت تستنى المحرك يرد بدل ما تعلن إنه مش متاح، ولو فشل بتوريك كلامه هو. و«عن التطبيق» بقى بيوريك النسخة والكود والجديد في التحديث."
 }
