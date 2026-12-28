@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.0/PrimeHub-1.6.0.apk",
-  "sha256": "967fa9370bd6f83bd808c64615813ec838e77e131a628fd4b7598e7292132ed8",
-  "notes": "تحديث 1.6.0: شاشة إعدادات جديدة بنفس قياسات Prime Charge، وتبويب التنزيل بيحمّل الفيديو من لينك مع سجل التحميلات وصور مصغّرة حقيقية."
+  "versionCode": 13,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.1/PrimeHub-1.6.1.apk",
+  "sha256": "01b08877974cf4de3c931cf70803a96f302584a6938d40ae19d7540a5bc576c5",
+  "notes": "تحديث 1.6.1: محرك التنزيل بقى يجيب الصورة والصوت من يوتيوب ويلزقهم في ملف واحد على الجهاز، فبقى بيوريك جودات الفيديو بدل الصوت بس."
 }
