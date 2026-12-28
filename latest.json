@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.2",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.2/PrimeHub-1.6.2.apk",
-  "sha256": "0ae170c5479fa0379b36f346cdda4c898f5902a495aa7a1e70de2c4dcd4326a1",
-  "notes": "تحديث 1.6.2: التحميل من يوتيوب بقى يختار الصوت اللي يناسب صيغة الفيديو، فالفيديوهات اللي صوتها Dolby أو opus بتتلزق صح بدل ما تفشل."
+  "versionCode": 15,
+  "versionName": "1.6.3",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.3/PrimeHub-1.6.3.apk",
+  "sha256": "b3b2d4458f2e8f811bf0fed1e09e198ca2ed3b8d62fc7c7bedacbb6b748128e5",
+  "notes": "تحديث 1.6.3: التحميل بقى بيرد على كل لينك، ولو المحرك وقع التطبيق بيقول كده بدل ما الزرار يفضل ساكت. وفيه فحص للمحرك في «عن المطور»."
 }
