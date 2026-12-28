@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.3.0/PrimeStatus-1.3.0.apk",
-  "sha256": "4a5111608367ac317a34184507132e2ca225f08459b795a770d586e868bde9c5",
-  "notes": "تحديث 1.3.0: شريط المشاهد اتظبط (إعجاب، مفضلة، مشاركة، حذف)، علامة «محفوظ» بقت واضحة وتتشال بالضغط، التابات وعناوين الأيام اتظبطوا، وشاشة البداية بقت خضرا غامقة بموجات بتتحرك."
+  "versionCode": 7,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.3.1/PrimeStatus-1.3.1.apk",
+  "sha256": "0dd126a05ba8e7f3e32cc4d160c99ce1e05542d95ba88eeb646863c2c2aad995",
+  "notes": "تحديث 1.3.1: شاشة البداية بقت موجات ناعمة بتتحرك فوق خلفية خضرا غامقة، وباقي التطبيق زي 1.3.0."
 }
