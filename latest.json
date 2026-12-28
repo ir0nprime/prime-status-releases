@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.2.1/PrimeStatus-1.2.1.apk",
-  "sha256": "96d259dfad575feed1e9f5681b205e012d4d7a659da9d32aa761dd57c08c83f3",
-  "notes": "إصلاح التحديث: شاشة التسطيب بتفتح لوحدها بعد إذن التسطيب، والتسطيب بقى بيمشي على نظام أندرويد وبيرجّع نتيجة. ومعاها شاشة تحديث جديدة، وإصلاح اختفاء الشبكة بعد الرجوع من الإعدادات."
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.3.0/PrimeStatus-1.3.0.apk",
+  "sha256": "4a5111608367ac317a34184507132e2ca225f08459b795a770d586e868bde9c5",
+  "notes": "تحديث 1.3.0: شريط المشاهد اتظبط (إعجاب، مفضلة، مشاركة، حذف)، علامة «محفوظ» بقت واضحة وتتشال بالضغط، التابات وعناوين الأيام اتظبطوا، وشاشة البداية بقت خضرا غامقة بموجات بتتحرك."
 }
