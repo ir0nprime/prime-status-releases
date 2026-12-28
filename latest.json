@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.6.8",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.8/PrimeHub-1.6.8.apk",
-  "sha256": "b44d005692824a07886ec1c719722e28d174e3cd89a4ea4a3e8ebb1247796f2f",
-  "notes": "تحديث 1.6.8: لينكات يوتيوب شورتس و youtu.be و m. و music. بقت مقبولة وبيتنضف منها الـ si وأي باراميتر زيادة، ومفيش خطوة بتفضل معلقة من غير وقت ومحسوب، و Prime Charge اتشال من لستة التحديثات."
+  "versionCode": 21,
+  "versionName": "1.6.9",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.9/PrimeHub-1.6.9.apk",
+  "sha256": "383f1b4fd3522397eace1dd6f60adef99a154e666a32ee4ef8956fe6d8cf3d20",
+  "notes": "تحديث 1.6.9: التطبيق بقى يسأل يوتيوب الأول إذا كان الفيديو موجود، فلو مش موجود أو مش متاح بتعرف في ثانية. وتلات رسايل مختلفة: لينك مش مدعوم، فيديو مش موجود، ومشكلة في المحرك أو النت."
 }
