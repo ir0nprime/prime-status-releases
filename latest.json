@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.6.6",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.6/PrimeHub-1.6.6.apk",
-  "sha256": "19d1c9941b416f88e1cab7e12f30cf55d6433b01a17a02bf57a143720a08ad97",
-  "notes": "تحديث 1.6.6: محرك التنزيل بقى بيتفك على الجهاز أول ما يتثبت التطبيق، وده اللي كان بيمنعه يشتغل خالص. ولو لسه بيفشل، السطر اللي تحت الرسالة في شاشة التحميل بيقولك إذا كانت ملفاته وصلت للجهاز ولا لأ."
+  "versionCode": 19,
+  "versionName": "1.6.7",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.7/PrimeHub-1.6.7.apk",
+  "sha256": "aa3aa923b12299e8630c57460247e82ce1287e7a54090294147a698a1d56059e",
+  "notes": "تحديث 1.6.7: لو التحميل فشل، الكارت بيقولك أنهي خطوة فشلت (اللينك، الشبكة، الحفظ) وكلام المحرك بالحرف، وآخر فشل بيتحفظ علشان تصوّره وتبعتُه."
 }
