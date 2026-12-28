@@ -1,7 +1,7 @@
 {
-    "versionCode": 37,
-    "versionName": "2.31.0",
-    "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v2.31.0/PrimeCharge-2.31.0.apk",
-    "sha256": "ef97770a590118a783b93bc765e35ecfc4b32093050441fc1fbe6b29a4318528",
-    "notes": "سرعة الشحن مع الشاشة الشغالة والمقفولة بقت بتتقاس فعلاً، وكل الألوان بتتبع الثيم اللي اخترته."
+ "versionCode": 39,
+ "versionName": "2.33.0",
+ "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v2.33.0/PrimeCharge-2.33.0.apk",
+ "sha256": "ba1ce1c3d55f84688461f117cea1242270325663fff50ab565005468932f8fb5",
+ "notes": "اسم التبويب في الشريط السفلي بقى داخل في الدايرة، وشيلنا كلمة «تجريبي»، وكارت الجلسات بيقول «مفيش جلسات لسه» بدل ما يلوم الموبايل."
 }
