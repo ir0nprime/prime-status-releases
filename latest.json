@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.8.0/PrimeHub-1.8.0.apk",
-  "sha256": "7fa2dff82336c2f478636666ce049885d7fb04e96c6a296dc9f4db4306308c2f",
-  "notes": "تحديث 1.8.0: التحميل الصوتي بقى شغال على كل المواقع، ولو الموقع بيهدّي الطلبات الرسالة بتقول كده وبيحاول تاني لوحده، وتفاصيل الفشل بقت بتعرض رسالة الخطأ الحقيقية."
+  "versionCode": 24,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.8.1/PrimeHub-1.8.1.apk",
+  "sha256": "25583bfef227543c692f803e3ab51521f4dc9209c6651c2a9f1abc64fe78b1b5",
+  "notes": "تحديث 1.8.1: التطبيق بقى يبلّغك بالإصدار الجديد بإشعار، مرة واحدة لكل إصدار، والفحص بيحصل أول ما تفتح التطبيق ومرة كل يوم في الخلفية. ولو إشعارات التطبيق مقفولة بتلاقي نفس الرسالة جوه التطبيق."
 }
