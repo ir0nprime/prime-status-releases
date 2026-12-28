@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.1/PrimeHub-1.6.1.apk",
-  "sha256": "01b08877974cf4de3c931cf70803a96f302584a6938d40ae19d7540a5bc576c5",
-  "notes": "تحديث 1.6.1: محرك التنزيل بقى يجيب الصورة والصوت من يوتيوب ويلزقهم في ملف واحد على الجهاز، فبقى بيوريك جودات الفيديو بدل الصوت بس."
+  "versionCode": 14,
+  "versionName": "1.6.2",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.2/PrimeHub-1.6.2.apk",
+  "sha256": "0ae170c5479fa0379b36f346cdda4c898f5902a495aa7a1e70de2c4dcd4326a1",
+  "notes": "تحديث 1.6.2: التحميل من يوتيوب بقى يختار الصوت اللي يناسب صيغة الفيديو، فالفيديوهات اللي صوتها Dolby أو opus بتتلزق صح بدل ما تفشل."
 }
