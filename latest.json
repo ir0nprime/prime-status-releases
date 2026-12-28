@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.3.3/PrimeStatus-1.3.3.apk",
-  "sha256": "67704496b2fc849d356f834df33a190798b6131f56276b17a50effc59895f7b7",
-  "notes": "تحديث 1.3.3: مدخل لقسم التحميل من شاشة الحالات (لسه شاشة تمهيدية)، وباقي التطبيق زي ما هو."
+  "versionCode": 12,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.0/PrimeHub-1.6.0.apk",
+  "sha256": "967fa9370bd6f83bd808c64615813ec838e77e131a628fd4b7598e7292132ed8",
+  "notes": "تحديث 1.6.0: شاشة إعدادات جديدة بنفس قياسات Prime Charge، وتبويب التنزيل بيحمّل الفيديو من لينك مع سجل التحميلات وصور مصغّرة حقيقية."
 }
