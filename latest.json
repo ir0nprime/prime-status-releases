@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.6.7",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.7/PrimeHub-1.6.7.apk",
-  "sha256": "aa3aa923b12299e8630c57460247e82ce1287e7a54090294147a698a1d56059e",
-  "notes": "تحديث 1.6.7: لو التحميل فشل، الكارت بيقولك أنهي خطوة فشلت (اللينك، الشبكة، الحفظ) وكلام المحرك بالحرف، وآخر فشل بيتحفظ علشان تصوّره وتبعتُه."
+  "versionCode": 20,
+  "versionName": "1.6.8",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.8/PrimeHub-1.6.8.apk",
+  "sha256": "b44d005692824a07886ec1c719722e28d174e3cd89a4ea4a3e8ebb1247796f2f",
+  "notes": "تحديث 1.6.8: لينكات يوتيوب شورتس و youtu.be و m. و music. بقت مقبولة وبيتنضف منها الـ si وأي باراميتر زيادة، ومفيش خطوة بتفضل معلقة من غير وقت ومحسوب، و Prime Charge اتشال من لستة التحديثات."
 }
