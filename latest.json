@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.6.9",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.6.9/PrimeHub-1.6.9.apk",
-  "sha256": "383f1b4fd3522397eace1dd6f60adef99a154e666a32ee4ef8956fe6d8cf3d20",
-  "notes": "تحديث 1.6.9: التطبيق بقى يسأل يوتيوب الأول إذا كان الفيديو موجود، فلو مش موجود أو مش متاح بتعرف في ثانية. وتلات رسايل مختلفة: لينك مش مدعوم، فيديو مش موجود، ومشكلة في المحرك أو النت."
+  "versionCode": 22,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.7.0/PrimeHub-1.7.0.apk",
+  "sha256": "937deb0c02282b85c28eb54cc4bb60103ca9498614e2a779f6b5c94ef0d21697",
+  "notes": "تحديث 1.7.0: محرك التنزيل بقى جوه التطبيق من أول تنزيل ومعه نسخة يوتيوب ديب الجديدة، وبيحدّث نفسه في الخلفية كل 14 يوم، ولو يوتيوب طلب تأكيد إنك مش روبوت الرسالة بقت تقول إن المحرك محتاج تحديث."
 }
