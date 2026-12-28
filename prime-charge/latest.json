@@ -1,7 +1,7 @@
 {
-    "versionCode": 35,
-    "versionName": "2.29.0",
-    "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v2.29.0/PrimeCharge-2.29.0.apk",
-    "sha256": "b4cce722557a9ed2bd062012c203b1133de4d3d8f6da4c600f0fc08b1cd20511",
-    "notes": "أول إصدار منشور: أرقام شحن حقيقية من الموبايل، من غير إعلانات ولا حساب."
+    "versionCode": 37,
+    "versionName": "2.31.0",
+    "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v2.31.0/PrimeCharge-2.31.0.apk",
+    "sha256": "ef97770a590118a783b93bc765e35ecfc4b32093050441fc1fbe6b29a4318528",
+    "notes": "سرعة الشحن مع الشاشة الشغالة والمقفولة بقت بتتقاس فعلاً، وكل الألوان بتتبع الثيم اللي اخترته."
 }
