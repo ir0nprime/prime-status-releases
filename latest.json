@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.2.0/PrimeStatus-1.2.0.apk",
-  "sha256": "0d858e432b3fb79ad39e74109eaf243d97294502f53ec219f46af821cf1f0843",
-  "notes": "تحديث 1.2.0: المشاهد بشكل ريلز بشريط إجراءات، تبويب بالأيام وتبويب المفضلة، إعدادات فولدرات جديدة، مساحة الكاش، احتفاظ تلقائي اختياري، وسبلاش متحرك."
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.2.1/PrimeStatus-1.2.1.apk",
+  "sha256": "96d259dfad575feed1e9f5681b205e012d4d7a659da9d32aa761dd57c08c83f3",
+  "notes": "إصلاح التحديث: شاشة التسطيب بتفتح لوحدها بعد إذن التسطيب، والتسطيب بقى بيمشي على نظام أندرويد وبيرجّع نتيجة. ومعاها شاشة تحديث جديدة، وإصلاح اختفاء الشبكة بعد الرجوع من الإعدادات."
 }
