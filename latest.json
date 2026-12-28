@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.1",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.3.1/PrimeStatus-1.3.1.apk",
-  "sha256": "0dd126a05ba8e7f3e32cc4d160c99ce1e05542d95ba88eeb646863c2c2aad995",
-  "notes": "تحديث 1.3.1: شاشة البداية بقت موجات ناعمة بتتحرك فوق خلفية خضرا غامقة، وباقي التطبيق زي 1.3.0."
+  "versionCode": 8,
+  "versionName": "1.3.2",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.3.2/PrimeStatus-1.3.2.apk",
+  "sha256": "26a013b267dd438994e98ae5e797d5347e0ff48d3d16167635c8db7421b6400a",
+  "notes": "تحديث 1.3.2: صف «تحقق من التحديث» في الإعدادات بيفحص فورًا ويوريك النتيجة، والفحص اللي بيفشل مش بيضيّع اليوم."
 }
