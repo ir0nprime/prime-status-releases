@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.7.0/PrimeHub-1.7.0.apk",
-  "sha256": "937deb0c02282b85c28eb54cc4bb60103ca9498614e2a779f6b5c94ef0d21697",
-  "notes": "تحديث 1.7.0: محرك التنزيل بقى جوه التطبيق من أول تنزيل ومعه نسخة يوتيوب ديب الجديدة، وبيحدّث نفسه في الخلفية كل 14 يوم، ولو يوتيوب طلب تأكيد إنك مش روبوت الرسالة بقت تقول إن المحرك محتاج تحديث."
+  "versionCode": 23,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.8.0/PrimeHub-1.8.0.apk",
+  "sha256": "7fa2dff82336c2f478636666ce049885d7fb04e96c6a296dc9f4db4306308c2f",
+  "notes": "تحديث 1.8.0: التحميل الصوتي بقى شغال على كل المواقع، ولو الموقع بيهدّي الطلبات الرسالة بتقول كده وبيحاول تاني لوحده، وتفاصيل الفشل بقت بتعرض رسالة الخطأ الحقيقية."
 }
