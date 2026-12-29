@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.8.2/PrimeHub-1.8.2.apk",
-  "sha256": "0b066ba56d5230fd1ccaa45fba495a3f9aabc9f8eb62252722465c8b52f9326c",
-  "notes": "تحديث 1.8.2: التحميل بيتأكد من الهاش المنشور قبل ما يفتح المثبّت، والفحص بقى بيستخدم طلب شرطي فمش بينزل الملف إلا لو فيه جديد، وبيشتغل من الكاش لما النت يكون مقفول."
+  "versionCode": 26,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.8.3/PrimeHub-1.8.3.apk",
+  "sha256": "c4e5a71e90851a140ed30fd294b95a9e5458212f2a2799facb1b5e7403ef7f93",
+  "notes": "تحديث 1.8.3: قسم التحميل بقى يستنى محرك التنزيل يجهّز نفسه بدل ما يقول فشل بعد 20 ثانية، وتحديث المحرك بقى بعد ما تحميل ينجح، والتطبيق بيقولك لو المساحة مش كفاية."
 }
