@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.9.6",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.6/PrimeHub-1.9.6.apk",
-  "sha256": "f016e5bc9784dd3b4ae8d8684d7ae7b026bf39a42ee98c5bed6a350b888780f9",
-  "notes": "تحديث 1.9.6: التطبيق بقى يتحقق من النسخة الجديدة بنفسه، ولو مقدرش يتحقق بيقولك."
+  "versionCode": 34,
+  "versionName": "1.9.7",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.7/PrimeHub-1.9.7.apk",
+  "sha256": "ac103fff8ed9b68f3c6ab7a38b633e2c2e6202b2563f03b7c7650f847b3cbf61",
+  "notes": "تحديث 1.9.7: التطبيق بيتحقق من النسخة الجديدة من مصدر أسرع، ولو مقدرش يتحقق بيقولك."
 }
