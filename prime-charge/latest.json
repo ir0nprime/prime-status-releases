@@ -1,16 +1,16 @@
 {
- "versionCode": 50,
- "versionName": "2.44.0",
- "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v2.44.0/PrimeCharge-2.44.0.apk",
- "sha256": "9b800ea7cd52befb3b803d3b667bd15040685c28b21e1c8642df328be93b4602",
- "notes": "«قيمنا» بقى يفتح التقييمات نفسها جوه موقعنا، مش صفحة على عنوان تاني.",
+ "versionCode": 51,
+ "versionName": "2.45.0",
+ "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v2.45.0/PrimeCharge-2.45.0.apk",
+ "sha256": "4e06fed6188d2dfdee32db638abed8b89caf1c4f958c89394fb18b934d7bfb4a",
+ "notes": "«قيمنا» بقى يفتح صفحة Prime Charge في موقعنا، اللي فيها التفاصيل واللقطات والتقييم.",
  "notice": {
-  "version": "2.44.0",
-  "title": "التقييمات بقت جوه الموقع",
-  "body": "النسخة دي بتغيّر مكان التقييمات بس.",
+  "version": "2.45.0",
+  "title": "صفحة التطبيق في الموقع فيها التقييم",
+  "body": "النسخة دي بتغيّر مكان التقييم بس.",
   "items": [
-   "«قيمنا» بيفتح قسم التقييمات في الموقع.",
-   "المتوسط وعدد التقييمات زي ما هما."
+   "«قيمنا» بيفتح صفحة Prime Charge في الموقع.",
+   "التفاصيل واللقطات والتقييم في صفحة واحدة."
   ]
  }
 }
