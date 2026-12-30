@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.9.4",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.4/PrimeHub-1.9.4.apk",
-  "sha256": "5038be3a67275782d96ce77148a4f71f4d12096b3e7ec17b3252190e1e64aa7a",
-  "notes": "تحديث 1.9.4: فيسبوك وإكس رجعوا يشتغلوا، وإلغاء التحميل بقى بيوقف فعلًا."
+  "versionCode": 32,
+  "versionName": "1.9.5",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.5/PrimeHub-1.9.5.apk",
+  "sha256": "bd3eade1556dd4a6f84687878283e1b4695ff3341fed2356490026fcf5238860",
+  "notes": "تحديث 1.9.5: التحميل في الخلفية بإشعار، وأسرع، وبيكمّل من مكانه، ورسالة الفشل بقت عربية واضحة."
 }
