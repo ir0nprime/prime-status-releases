@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.8.3/PrimeHub-1.8.3.apk",
-  "sha256": "c4e5a71e90851a140ed30fd294b95a9e5458212f2a2799facb1b5e7403ef7f93",
-  "notes": "تحديث 1.8.3: قسم التحميل بقى يستنى محرك التنزيل يجهّز نفسه بدل ما يقول فشل بعد 20 ثانية، وتحديث المحرك بقى بعد ما تحميل ينجح، والتطبيق بيقولك لو المساحة مش كفاية."
+  "versionCode": 28,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.1/PrimeHub-1.9.1.apk",
+  "sha256": "b180e06e08254667ef7fe89f45a35255440f356ef1b9bd506249b3e328d9687e",
+  "notes": "تحديث 1.9.1: بينترست بيشتغل، وقائمة المواقع بقت صادقة."
 }
