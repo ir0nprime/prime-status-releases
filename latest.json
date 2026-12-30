@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.1/PrimeHub-1.9.1.apk",
-  "sha256": "b180e06e08254667ef7fe89f45a35255440f356ef1b9bd506249b3e328d9687e",
-  "notes": "تحديث 1.9.1: بينترست بيشتغل، وقائمة المواقع بقت صادقة."
+  "versionCode": 29,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.2/PrimeHub-1.9.2.apk",
+  "sha256": "9bc59f6eb8fef2a9726f20e6f69120a991a07e503ff318dde49fed2ff08e4a5c",
+  "notes": "تحديث 1.9.2: إصلاح قفل التطبيق عند التنزيل."
 }
