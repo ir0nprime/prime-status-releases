@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.9.8",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.8/PrimeHub-1.9.8.apk",
-  "sha256": "b6fb9a339d66b37fdc906e727c032c6418d6a44e0e12093717ee646526b6d676",
-  "notes": "تحديث 1.9.8: التنزيلات بقت أنضف - العناوين والترقيم في مكانهم، والتاريخ يوم/شهر/سنة."
+  "versionCode": 36,
+  "versionName": "1.9.9",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.9/PrimeHub-1.9.9.apk",
+  "sha256": "d0646040e85b8d7b95759fc83ac718bf8cb071e275550bf6410b0e6a10ec2ee5",
+  "notes": "تحديث 1.9.9: سطر تيليجرام في شاشة المطور يفتحلك @IR00N_PRIME، وأسماء الفيديوهات اللاتينية بقت تظهر صح، وتاريخ التحميل بقى يوم/شهر/سنة."
 }
