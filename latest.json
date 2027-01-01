@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.9.10",
-  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.10/PrimeHub-1.9.10.apk",
-  "sha256": "50de8cdc04bc0143bf5b3d978e5b5f43f8ecf7248d65dba6002306195435347a",
-  "notes": "تحديث 1.9.10: شاشة المطور بقت تقول الحقيقة عن محرك التنزيل، وسطر تيليجرام بيفتحلك @IR00N_PRIME."
+  "versionCode": 38,
+  "versionName": "1.9.11",
+  "apkUrl": "https://github.com/ir0nprime/prime-status-releases/releases/download/v1.9.11/PrimeHub-1.9.11.apk",
+  "sha256": "b7308c4edd3f1a781e13b31cd0eb78a883be36dfa339ae63ce9a0f8e97db5285",
+  "notes": "تحديث 1.9.11: شاشة المطور فيها زرار «جرّب المحرك دلوقتي» بيشغّل محرك التنزيل ويقولك نتيجته هو، مش كلام عن النسخة."
 }
